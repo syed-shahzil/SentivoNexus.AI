@@ -4,8 +4,7 @@
 
 <div align="center">
 
-<!-- Drop your brand banner at images/banner.png -->
-<img src="images/banner.png" alt="SentivoNexus.AI" width="100%" />
+<img src="images/logo.jpeg" alt="SentivoNexus.AI" width="100%" />
 
 <h1>🧠 SentivoNexus.AI</h1>
 
