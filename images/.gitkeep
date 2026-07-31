@@ -1,0 +1,12 @@
+# Place README screenshots and brand assets here.
+#
+# Expected files (referenced by the root README):
+#   banner.png              — hero banner / brand cover
+#   logo.png                — square logo
+#   architecture.png        — (optional) rendered architecture diagram
+#   01-create-room.png      — workflow: create a room
+#   02-prejoin.png          — workflow: pre-join / device check
+#   03-join-requests.png    — workflow: admit participants
+#   04-video-call.png       — workflow: live call
+#   05-analytics.png        — workflow: analytics dashboard
+#   06-chatbot.png          — workflow: AI chatbot
