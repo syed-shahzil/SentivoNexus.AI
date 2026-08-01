@@ -204,17 +204,23 @@ Registration gives instant, live feedback as you type — no dead-end errors, no
 The landing experience and authentication flow, end-to-end.
 
 <p align="center">
-  <video src="Videos/welcomeAndLoginScreens.mp4" controls width="100%"></video>
+  <a href="Videos/welcomeAndLoginScreens.mp4">
+    <img alt="Watch: Welcome & Login" src="https://img.shields.io/badge/▶%20Watch-Welcome%20%26%20Login-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <br/>
+  <sub>Opens GitHub's built-in video player — full quality, sound on.</sub>
 </p>
-<p align="center"><em>Video not playing? <a href="Videos/welcomeAndLoginScreens.mp4">Open it directly</a>.</em></p>
 
 ### 3️⃣ Dashboard Overview
 A guided look at the homepage — the command center for rooms, history, and analytics.
 
 <p align="center">
-  <video src="Videos/homeScreenOverview.mp4" controls width="100%"></video>
+  <a href="Videos/homeScreenOverview.mp4">
+    <img alt="Watch: Dashboard Overview" src="https://img.shields.io/badge/▶%20Watch-Dashboard%20Overview-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <br/>
+  <sub>Opens GitHub's built-in video player — full quality, sound on.</sub>
 </p>
-<p align="center"><em>Video not playing? <a href="Videos/homeScreenOverview.mp4">Open it directly</a>.</em></p>
 
 ### 4️⃣ Create a Room
 Spin up a meeting room from the dashboard in one click.
