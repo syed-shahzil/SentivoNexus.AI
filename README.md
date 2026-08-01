@@ -193,37 +193,75 @@ flowchart LR
 
 ## 🧭 How It Works — Step by Step
 
-> 📸 *Screenshots below are placeholders — drop the real images into the `images/` folder.*
+> 🎬 A complete walkthrough — from sign-up to AI-powered meeting intelligence.
 
-### 1️⃣ Create a Room
+### 1️⃣ Sign Up — Real-Time Validation
+Registration gives instant, live feedback as you type — no dead-end errors, no guesswork.
+
+<p align="center"><img src="images/runTimeFeedbackDuringRegistration.png" alt="Real-time registration feedback" width="85%" /></p>
+
+### 2️⃣ Welcome & Login
+The landing experience and authentication flow, end-to-end.
+
+<p align="center">
+  <video src="Videos/welcomeAndLoginScreens.mp4" controls width="100%"></video>
+</p>
+<p align="center"><em>Video not playing? <a href="Videos/welcomeAndLoginScreens.mp4">Open it directly</a>.</em></p>
+
+### 3️⃣ Dashboard Overview
+A guided look at the homepage — the command center for rooms, history, and analytics.
+
+<p align="center">
+  <video src="Videos/homeScreenOverview.mp4" controls width="100%"></video>
+</p>
+<p align="center"><em>Video not playing? <a href="Videos/homeScreenOverview.mp4">Open it directly</a>.</em></p>
+
+### 4️⃣ Create a Room
 Spin up a meeting room from the dashboard in one click.
 
-![Create a room](images/01-create-room.png)
+<p align="center"><img src="images/createRoomInterfaceForm.png" alt="Create a room" width="85%" /></p>
 
-### 2️⃣ Pre-Join / Device Check
+### 5️⃣ Pre-Join / Device Check
 Preview your camera and mic before entering — no surprises on the call.
 
-![Pre-join screen](images/02-prejoin.png)
+<p align="center"><img src="images/prejoinMeetingScreen.png" alt="Pre-join screen" width="85%" /></p>
 
-### 3️⃣ Admit Participants
+### 6️⃣ Admit Participants
 Guests knock; the host sees who's requesting and **accepts or rejects** each join.
 
-![Join requests](images/03-join-requests.png)
+<p align="center"><img src="images/addParticipentsToMeeting.png" alt="Add participants" width="85%" /></p>
 
-### 4️⃣ Run the Live Call
+### 7️⃣ Run the Live Call
 Crystal video, in-call controls, and silent **speaker-aware audio capture** powering the analytics later.
 
-![Live video call](images/04-video-call.png)
+<p align="center"><img src="images/mainMeetingScreen.png" alt="Live video call" width="85%" /></p>
 
-### 5️⃣ Explore Analytics
-After the meeting, dive into **segmentation, tone-aware speaker analytics, profiles and meeting intelligence**.
+### 8️⃣ Explore Analytics
+*(Screenshot coming soon — the module is fully built and shipping.)*
 
-![Analytics dashboard](images/05-analytics.png)
+After the meeting ends, the Analytics module turns raw audio and transcript into structured intelligence:
 
-### 6️⃣ Chat With Your Meetings
-Ask anything — the **hybrid-RAG assistant** answers from your real meeting history, streamed live.
+- 🗣️ **Speaker Analysis** — talk-time, dominance, and engagement per participant
+- 🎭 **Sentiment Analysis** — tone, emotion, and sarcasm probability, not just the words
+- 🔍 **Explainable AI (XAI)** — every score traces back to the exact sentences that produced it
+- 🧠 **Meeting Intelligence** — auto-segmented overview, decisions, tasks, and open issues
+- 💬 **Conversation Insights** — friction, hesitation, and collaboration patterns, surfaced automatically
 
-![AI chatbot](images/06-chatbot.png)
+> 🧬 **Agent-Ready:** every meeting transcript feeds the **Vectorless RAG** pipeline, giving future autonomous
+> agents structured, queryable memory to reason and retrieve over — not just a wall of text.
+
+### 9️⃣ Chat With Your Meetings
+*(Screenshot coming soon — the module is fully built and shipping.)*
+
+The chatbot doesn't lean on a single retrieval strategy — it runs **three AI pipelines simultaneously**,
+one of the platform's core architectural strengths:
+
+- 🧮 **Vector RAG** — semantic search over meeting chunks for fuzzy, conceptual questions
+- 🗄️ **Vectorless RAG** — structured DB tools for exact facts, counts, and lists
+- 🛡️ **Safety-Aware RAG** — guards every response against unsafe, out-of-scope, or hallucinated answers
+
+Together they let you ask anything — from *"what did we decide about pricing?"* to *"who sounded frustrated
+in yesterday's call?"* — and get a fast, accurate, streamed answer you can trust.
 
 <div align="center">
 
@@ -266,6 +304,7 @@ SentivoNexus/
 ├── ⚙️  SN-Backend/       → FastAPI AI backend (pipelines, RAG, analytics) → see its README
 ├── 📡  SentivoServer/    → WebRTC signaling server  🔒 kept private
 ├── 🖼️  images/           → README screenshots & brand assets
+├── 🎬  Videos/            → README walkthrough videos
 └── 📄  README.md         → you are here
 ```
 
@@ -286,6 +325,47 @@ Designing explainable, tone-aware, agent-ready AI systems.
 <a href="https://github.com/syed-shahzil">
   <img alt="GitHub @syed-shahzil" src="https://img.shields.io/badge/GitHub-@syed--shahzil-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
+
+</div>
+
+---
+
+## 🧭 Explore the Codebase
+
+<div align="center">
+
+The platform is split into two open-source services — click through to explore either one in depth.
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+
+<h3>⚙️ Backend</h3>
+
+**FastAPI · AI Pipelines · Hybrid-RAG · Analytics Engine**
+
+The intelligence core — transcription, tone analysis, segmentation, and the multi-pipeline RAG engine all live here.
+
+<a href="https://github.com/SentivoNexus/Backend">
+  <img alt="Explore the Backend" src="https://img.shields.io/badge/Explore-Backend-06b6d4?style=for-the-badge&logo=fastapi&logoColor=white" />
+</a>
+
+</td>
+<td width="50%" align="center" valign="top">
+
+<h3>🖥️ Frontend</h3>
+
+**React 18 · Vite · WebRTC · TailwindCSS**
+
+The experience layer — real-time video calls, live dashboards, analytics views, and the chat interface.
+
+<a href="https://github.com/SentivoNexus/Frontend">
+  <img alt="Explore the Frontend" src="https://img.shields.io/badge/Explore-Frontend-a855f7?style=for-the-badge&logo=react&logoColor=white" />
+</a>
+
+</td>
+</tr>
+</table>
 
 </div>
 
